@@ -1,0 +1,13 @@
+{
+  "name": "chess-move-advisor",
+  "version": "1.0.0",
+  "description": "Browser-based chess analysis tool: best moves for both sides, move-quality review, evaluation graph and opening names. Single file, no dependencies.",
+  "author": "Arnav K",
+  "private": true,
+  "scripts": {
+    "test": "node tests/engine.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
